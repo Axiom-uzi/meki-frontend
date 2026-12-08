@@ -30,3 +30,38 @@ dist-ssr
 
 # Visual Studio
 .vs/
+
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# ASP.NET Core sensitive configuration
+appsettings.Development.json
+
+# Node.js dependencies
+node_modules/
+
+# .NET build files
+bin/
+obj/
+
+# Build outputs
+dist/
+build/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# VS Code local settings
+.vscode/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

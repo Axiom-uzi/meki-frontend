@@ -5,7 +5,7 @@ import Navbar from './components/Navbar.jsx';
 import Footer from './components/Footer.jsx';
 
 import Home from './pages/home.jsx';
-import Campaign from './pages/campaign.jsx';
+import Campaign from './pages/Campaigns.jsx';
 import About from './pages/about.jsx';
 import Contact from './pages/contact.jsx';
 

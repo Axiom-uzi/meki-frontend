@@ -2,10 +2,10 @@
 
 function About() {
   return (
-    <main className="about-page">
+    <main className="About-page">
 
       {/* About hero */}
-      <section className="about-hero">
+      <section className="About-hero">
         <div className="container">
 
           <span className="section-tag">
@@ -28,7 +28,7 @@ function About() {
       </section>
 
       {/* The idea behind MEKI */}
-<section className="about-idea-section">
+<section className="About-idea-section">
   <div className="container">
 
     <div className="row align-items-center g-5">
@@ -58,7 +58,7 @@ function About() {
           always been part of how we move forward.
         </p>
 
-        <p className="about-idea-text">
+        <p className="About-idea-text">
           MEKI builds on this spirit by providing a shared
           digital platform where individuals, groups and
           organisations can create campaigns, bring supporters
@@ -72,7 +72,7 @@ function About() {
   </div>
 </section>
 {/* Community and causes */}
-<section className="about-community-section">
+<section className="About-community-section">
   <div className="container">
 
     <div className="section-heading text-center">
@@ -97,7 +97,7 @@ function About() {
     <div className="row g-4 mt-4">
 
       <div className="col-md-6 col-lg-4">
-        <div className="about-community-card">
+        <div className="About-community-card">
           <span>01</span>
           <h3>Service Organisations</h3>
           <p>
@@ -108,7 +108,7 @@ function About() {
       </div>
 
       <div className="col-md-6 col-lg-4">
-        <div className="about-community-card">
+        <div className="About-community-card">
           <span>02</span>
           <h3>Churches & Charity</h3>
           <p>
@@ -119,7 +119,7 @@ function About() {
       </div>
 
       <div className="col-md-6 col-lg-4">
-        <div className="about-community-card">
+        <div className="About-community-card">
           <span>03</span>
           <h3>Chamas & Groups</h3>
           <p>
@@ -130,7 +130,7 @@ function About() {
       </div>
 
       <div className="col-md-6 col-lg-4">
-        <div className="about-community-card">
+        <div className="About-community-card">
           <span>04</span>
           <h3>Education & Youth</h3>
           <p>
@@ -141,7 +141,7 @@ function About() {
       </div>
 
       <div className="col-md-6 col-lg-4">
-        <div className="about-community-card">
+        <div className="About-community-card">
           <span>05</span>
           <h3>Personal Causes</h3>
           <p>
@@ -152,7 +152,7 @@ function About() {
       </div>
 
       <div className="col-md-6 col-lg-4">
-        <div className="about-community-card">
+        <div className="About-community-card">
           <span>06</span>
           <h3>Community Projects</h3>
           <p>
@@ -168,7 +168,7 @@ function About() {
 </section>
 
         {/* Mission and vision */}
-<section className="about-purpose-section">
+<section className="About-purpose-section">
   <div className="container">
 
     <div className="row g-4">

@@ -5,20 +5,20 @@ function CampaignCard({ title, category, description, raised = 0, goal = 0, imag
     : 0;
 
   return (
-    <div className="campaign-card">
+    <div className="Campaign-Card">
 
-      <div className="campaign-image">
+      <div className="Campaign-image">
         <img src={image} alt={title} />
-        <span className="campaign-category">{category}</span>
+        <span className="Campaign-category">{category}</span>
       </div>
 
-      <div className="campaign-content">
+      <div className="Campaign-content">
 
         <h3>{title}</h3>
 
         <p>{description}</p>
 
-        <div className="campaign-funding">
+        <div className="Campaign-funding">
           <strong>KSh {raised.toLocaleString()}</strong>
           <span>of KSh {goal.toLocaleString()}</span>
         </div>
@@ -36,7 +36,7 @@ function CampaignCard({ title, category, description, raised = 0, goal = 0, imag
           />
         </div>
 
-        <div className="campaign-progress-label">
+        <div className="Campaign-progress-label">
           {Math.round(progress)}% funded
         </div>
 

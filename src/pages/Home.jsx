@@ -223,7 +223,7 @@ function HowItWorks() {
 
 
 function FeaturedCampaigns() {
-  const campaigns = [
+  const Campaigns = [
     {
       title: 'Education for Every Child',
       category: 'EDUCATION',

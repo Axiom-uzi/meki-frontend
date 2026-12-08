@@ -5,7 +5,7 @@ import { useState } from "react";
 function Campaigns() {
     const [activeTab, setActiveTab] = useState("story");
 
-    const campaign = {
+    const Campaign = {
         category: "COMMUNITY DEVELOPMENT",
         status: "ACTIVE",
         title: "Building a better future, together.",
@@ -19,7 +19,7 @@ function Campaigns() {
     };
 
     const progress = Math.round(
-        (campaign.raised / campaign.target) * 100
+        (Campaign.raised / Campaign.target) * 100
     );
 
     const supporters = [
@@ -57,27 +57,27 @@ function Campaigns() {
 
                     <div className="campaign-labels">
                         <span className="campaign-category">
-                            {campaign.category}
+                            {Campaign.category}
                         </span>
 
                         <span className="campaign-status">
-                            ● {campaign.status}
+                            ● {Campaign.status}
                         </span>
                     </div>
 
-                    <h1>{campaign.title}</h1>
+                    <h1>{Campaign.title}</h1>
 
-                    <p>{campaign.subtitle}</p>
+                    <p>{Campaign.subtitle}</p>
 
                     <div className="campaign-meta">
-                        <span>◉ {campaign.supporters} supporters</span>
-                        <span>◷ {campaign.daysLeft} days remaining</span>
+                        <span>◉ {Campaign.supporters} supporters</span>
+                        <span>◷ {Campaign.daysLeft} days remaining</span>
                     </div>
 
                 </div>
 
                 <div className="campaign-hero-image">
-                    <img src={campaign.image} alt="Community campaign" />
+                    <img src={Campaign.image} alt="Community campaign" />
                 </div>
 
             </section>
@@ -231,7 +231,7 @@ function Campaigns() {
                         </span>
 
                         <h2>
-                            KSh {campaign.raised.toLocaleString()}
+                            KSh {Campaign.raised.toLocaleString()}
                         </h2>
 
                         <p className="raised-label">

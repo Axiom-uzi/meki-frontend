@@ -309,16 +309,7 @@ function Campaigns() {
             </section>
 
 
-            {/* FOOTER */}
-            <footer className="campaign-footer">
-                <div className="campaign-logo">
-                    MEKI<span>.</span>
-                </div>
-
-                <p>Community has always been our greatest resource.</p>
-
-                <span>© 2026 MEKI. All rights reserved.</span>
-            </footer>
+            
 
         </div>
     );

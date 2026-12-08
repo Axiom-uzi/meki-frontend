@@ -1,7 +1,8 @@
 
-function CampaignCard({ title, category, description, raised, goal, image }) {
-
-  const progress = (raised / goal) * 100;
+function CampaignCard({ title, category, description, raised = 0, goal = 0, image }) {
+  const progress = goal > 0
+    ? Math.min((raised / goal) * 100, 100)
+    : 0;
 
   return (
     <div className="campaign-card">
@@ -22,11 +23,17 @@ function CampaignCard({ title, category, description, raised, goal, image }) {
           <span>of KSh {goal.toLocaleString()}</span>
         </div>
 
-        <div className="progress meki-progress">
+        <div
+          className="progress meki-progress"
+          role="progressbar"
+          aria-valuenow={Math.round(progress)}
+          aria-valuemin="0"
+          aria-valuemax="100"
+        >
           <div
             className="progress-bar"
             style={{ width: `${progress}%` }}
-          ></div>
+          />
         </div>
 
         <div className="campaign-progress-label">

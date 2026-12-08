@@ -1,7 +1,7 @@
 
 
-import Navbar from '../components/navbar';
-import Footer from '../components/footer';
+import Navbar from '../components/Navbar.jsx';
+import Footer from '../components/Footer.jsx';
 import { Outlet } from 'react-router-dom';
 
 function MainLayout() {
